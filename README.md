@@ -21,10 +21,8 @@
 
   ## 📝 자격증
   ---
-  ![aws-certified-solutions-architect-associate](https://github.com/unihit/unihit/assets/40714505/9697df96-d084-4dce-baa4-17d69a5a54d1)
-  ![aws-certified-solutions-architect-professional](https://github.com/unihit/unihit/assets/40714505/21e9603f-3c3b-43b3-8e1f-180bb7802f0b)
-  ![aws-partner-accreditation-technical](https://github.com/unihit/unihit/assets/40714505/2afba40f-9668-45fb-948f-f51e0e537a84)
-  ![cka-certified-kubernetes-administrator](https://github.com/unihit/unihit/assets/40714505/daf0c77c-22c0-4eab-87be-695aa0c52c73)
+  <img src="https://github.com/unihit/unihit/assets/40714505/9697df96-d084-4dce-baa4-17d69a5a54d1" alt="aws-certified-solutions-architect-associate" width="180"> <img src="https://github.com/unihit/unihit/assets/40714505/21e9603f-3c3b-43b3-8e1f-180bb7802f0b" alt="aws-certified-solutions-architect-professional" width="180"> <img src="https://github.com/user-attachments/assets/d27286be-e725-47e2-91f3-b4aa2e573e97" alt="aws-certified-machine-learning-specialty" width="180"> <img src="https://github.com/unihit/unihit/assets/40714505/2afba40f-9668-45fb-948f-f51e0e537a84" alt="aws-partner-accreditation-technical" width="180"> <img src="https://github.com/unihit/unihit/assets/40714505/daf0c77c-22c0-4eab-87be-695aa0c52c73" alt="cka-certified-kubernetes-administrator" width="180">
+
   ---
   
   [![unihit's github stats](https://github-readme-stats.vercel.app/api?username=unihit&theme=dracula&show_icons=true)](https://github.com/unihit)
