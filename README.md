@@ -1,12 +1,10 @@
-### 안녕하세요! 👋 Cloud Engineer '황인태' 입니다!
+### 안녕하세요! 👋 Cloud Engineer '황인태'입니다!
 
 AWS 인프라 설계·구축을 하는 Solutions Architect입니다.
 
-편리해지려는 변화를 추구합니다.<br>
-편리하고 간편한 것을 좋아합니다.<br>
-익숙한 것보다 편리한 것을 좋아합니다.<br>
-그래서 편리해지는 것에 대해 수고를 마다하지 않습니다.<br>
-편리해지는 변화라면 언제든지 환영합니다.<br>
+불편한 걸 그냥 넘기지 못하는 성격이라, 일상과 업무에서 반복되는 일을 직접 도구로 만들어 해결합니다. 익숙한 방식보다 편리한 방식을 택하고, 편리해지는 변화라면 수고를 마다하지 않습니다.
+
+아래 대표 프로젝트들이 그 결과물입니다.
 
 개인적인 문의사항은 아래 메일로 부탁드립니다.<br>
 <a href="mailto:unihitsa@gmail.com"><img src="https://img.shields.io/badge/Gmail-unihitsa%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
