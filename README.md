@@ -13,13 +13,10 @@ AWS 인프라 설계·구축을 하는 Solutions Architect입니다.
   
   ## 💻 Tech Stack
   
-  <img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white">  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
-  
-  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">  <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black">
-
-  <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
+<img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white"><br>
+  <img src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img src="https://img.shields.io/badge/react-61DAFB?style=for-the-badge&logo=react&logoColor=black"><br>
+  <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=for-the-badge&logo=Amazon%20AWS&logoColor=white"/><br>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
 
   ## 📝 자격증
   <img src="https://github.com/user-attachments/assets/3b80d05d-0745-4540-b014-dff828e22ba6" alt="aws-certified-solutions-architect-associate" width="160"> <img src="https://github.com/user-attachments/assets/7fbaaed3-56eb-4415-aa16-a156790d38a0" alt="aws-certified-solutions-architect-professional" width="160"> <img src="https://github.com/user-attachments/assets/d27286be-e725-47e2-91f3-b4aa2e573e97" alt="aws-certified-machine-learning-specialty" width="160"> <img src="https://github.com/user-attachments/assets/532dc5a1-3913-4363-89ec-8bd14a1130f1" alt="aws-partner-accreditation-technical" width="160"> <img src="https://github.com/user-attachments/assets/e8776398-3f7b-40f9-a7bc-df97d53323e8" alt="cka-certified-kubernetes-administrator" width="160">
