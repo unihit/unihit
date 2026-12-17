@@ -6,7 +6,8 @@ AWS 인프라 설계·구축을 하는 Solutions Architect입니다.
 
 아래 대표 프로젝트들이 그 결과물입니다.
 
-개인적인 문의사항은 아래 메일로 부탁드립니다.<br>
+개인적인 문의사항은 아래 메일로 부탁드립니다.
+
 <a href="mailto:unihitsa@gmail.com"><img src="https://img.shields.io/badge/Gmail-unihitsa%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"></a>
 
 <div align="center">
