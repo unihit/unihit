@@ -26,7 +26,7 @@ AWS 인프라 설계·구축을 하는 Solutions Architect입니다.
 
   ## 🛠️ 대표 프로젝트
 
-  **[쎈 가계부](https://unihit.github.io/ssen-ledger/)** ([저장소](https://github.com/unihit/ssen-ledger)) — 카드 혜택까지 챙기는 개인 가계부. React/Supabase 기반에 AI 에이전트용 REST API를 붙여, 말로 기록하면 가계부에 쌓입니다.
+  **[쎈 가계부](https://unihit.github.io/ssen-ledger/)** ([저장소](https://github.com/unihit/ssen-ledger)) — React/Supabase 가계부 + AI 에이전트용 REST API
 
   **[Muse Planner](https://unihit.github.io/muse-planner/)** — 일정과 할 일을 한 화면에서 관리하는 개인 플래너 웹앱입니다.
 
