@@ -6,6 +6,8 @@
 그래서 편리해지는 것에 대해 수고를 마다하지 않습니다.<br>
 편리해지는 변화라면 언제든지 환영합니다.<br>
 
+개인적인 문의사항은 unihitsa@gmail.com으로 부탁드립니다.
+
 <div align="center">
   
   ## 💻 Teck Stack
