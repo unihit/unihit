@@ -11,7 +11,6 @@
 <div align="center">
   
   ## 💻 Teck Stack
-  ---
   
   <img src="https://img.shields.io/badge/html-E34F26?style=for-the-badge&logo=html5&logoColor=white">  <img src="https://img.shields.io/badge/css-1572B6?style=for-the-badge&logo=css3&logoColor=white">
   
@@ -20,7 +19,6 @@
   <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&logo=Amazon%20AWS&logoColor=white"/>
 
   ## 📝 자격증
-  ---
   <img src="https://github.com/user-attachments/assets/3b80d05d-0745-4540-b014-dff828e22ba6" alt="aws-certified-solutions-architect-associate" width="160"> <img src="https://github.com/user-attachments/assets/7fbaaed3-56eb-4415-aa16-a156790d38a0" alt="aws-certified-solutions-architect-professional" width="160"> <img src="https://github.com/user-attachments/assets/d27286be-e725-47e2-91f3-b4aa2e573e97" alt="aws-certified-machine-learning-specialty" width="160"> <img src="https://github.com/user-attachments/assets/532dc5a1-3913-4363-89ec-8bd14a1130f1" alt="aws-partner-accreditation-technical" width="160"> <img src="https://github.com/user-attachments/assets/e8776398-3f7b-40f9-a7bc-df97d53323e8" alt="cka-certified-kubernetes-administrator" width="160">
 
   ---
