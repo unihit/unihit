@@ -21,7 +21,7 @@
 
   ## 📝 자격증
   ---
-  <img src="https://github.com/unihit/unihit/assets/40714505/9697df96-d084-4dce-baa4-17d69a5a54d1" alt="aws-certified-solutions-architect-associate" width="160"> <img src="https://github.com/unihit/unihit/assets/40714505/21e9603f-3c3b-43b3-8e1f-180bb7802f0b" alt="aws-certified-solutions-architect-professional" width="160"> <img src="https://github.com/user-attachments/assets/d27286be-e725-47e2-91f3-b4aa2e573e97" alt="aws-certified-machine-learning-specialty" width="160"> <img src="https://github.com/unihit/unihit/assets/40714505/2afba40f-9668-45fb-948f-f51e0e537a84" alt="aws-partner-accreditation-technical" width="160"> <img src="https://github.com/unihit/unihit/assets/40714505/daf0c77c-22c0-4eab-87be-695aa0c52c73" alt="cka-certified-kubernetes-administrator" width="160">
+  <img src="https://github.com/user-attachments/assets/3b80d05d-0745-4540-b014-dff828e22ba6" alt="aws-certified-solutions-architect-associate" width="160"> <img src="https://github.com/user-attachments/assets/7fbaaed3-56eb-4415-aa16-a156790d38a0" alt="aws-certified-solutions-architect-professional" width="160"> <img src="https://github.com/user-attachments/assets/d27286be-e725-47e2-91f3-b4aa2e573e97" alt="aws-certified-machine-learning-specialty" width="160"> <img src="https://github.com/user-attachments/assets/532dc5a1-3913-4363-89ec-8bd14a1130f1" alt="aws-partner-accreditation-technical" width="160"> <img src="https://github.com/user-attachments/assets/e8776398-3f7b-40f9-a7bc-df97d53323e8" alt="cka-certified-kubernetes-administrator" width="160">
 
   ---
   
@@ -30,8 +30,7 @@
 
 
 <!--
-**unihit/unihit** is a ✨ _special_ ✨ repository because it![Uploading aws-certified-solutions-architect-associate.png…]()
-s `README.md` (this file) appears on your GitHub profile.
+**unihit/unihit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -44,3 +43,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+
